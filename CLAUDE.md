@@ -8,14 +8,13 @@ This is a **GitHub profile repository** — its only purpose is to host `README.
 
 ## Making Changes
 
-The only meaningful file is `README.md`. It uses embedded HTML, shields.io badges, animated SVGs, and GitHub stats cards (github-readme-stats, github-profile-trophy). When editing:
+The only meaningful file is `README.md`. It is intentionally minimal: a short intro, a monochrome shields.io badge row for the tech stack, featured projects, sites, and contact links. When editing:
 
-- Keep the existing HTML/Markdown hybrid style consistent.
-- Badge image URLs follow the pattern: `https://img.shields.io/badge/<label>-<message>-<color>?style=flat-square&logo=<name>&logoColor=white`
-- Project / stats / language cards are served by the third-party `github-readme-stats` **mirror** `github-readme-stats-one.vercel.app`. ⚠️ The official `github-readme-stats.vercel.app` deployment is frequently paused (HTTP 503 `DEPLOYMENT_PAUSED`); if the cards break, curl the URLs and switch to a working mirror or self-host.
-- The contribution heatmap uses `ghchart.rshah.org` (not Vercel-dependent), the streak card uses `streak-stats.demolab.com`, and the animated typing banner uses `readme-typing-svg.demolab.com`.
-- `github-profile-trophy.vercel.app` and `github-readme-activity-graph.vercel.app` currently return HTTP 402 (payment required) — do not use them.
-- Always verify every `<img src>` in `README.md` returns HTTP 200 with an `image/*` content type before pushing, since these are all third-party services.
+- Keep the minimalist style: no animated banners (`capsule-render`), typing SVGs, stat/trophy cards, or contribution heatmaps. An earlier, much flashier version was deliberately removed.
+- Badge image URLs follow the pattern: `https://img.shields.io/badge/<label>-1f2328?style=flat-square&logo=<name>&logoColor=white` (monochrome `1f2328` keeps it subtle in both light and dark themes).
+- Prefer plain Markdown links and lists over HTML tables or emoji decoration.
+- Every `<img src>` is a third-party service — verify it returns HTTP 200 with an `image/*` content type before pushing.
+- If stat cards are ever added back: the official `github-readme-stats.vercel.app` is frequently paused (HTTP 503 `DEPLOYMENT_PAUSED`); the mirror `github-readme-stats-one.vercel.app` works, while `github-profile-trophy.vercel.app` and `github-readme-activity-graph.vercel.app` return HTTP 402 (payment required).
 
 ## User Context
 
@@ -51,4 +50,4 @@ The only meaningful file is `README.md`. It uses embedded HTML, shields.io badge
 
 ### Theme
 
-The profile uses a “冬日夜晚，走进那一盏温暖的窗” (winter-night, warm-window) visual concept as **visual guidance only** — do NOT write this phrase into the visible README text. Stat cards use the `tokyonight` theme, and the accent color is `#58A6FF`.
+The profile uses a “冬日夜晚，走进那一盏温暖的窗” (winter-night, warm-window) visual concept as **visual guidance only** — do NOT write this phrase into the visible README text. Accent color is `#58A6FF`.
