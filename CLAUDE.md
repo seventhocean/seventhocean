@@ -14,6 +14,7 @@ The only meaningful file is `README.md`. It is intentionally minimal: a centered
 - Badge image URLs follow the pattern: `https://img.shields.io/badge/<label>-1f2328?style=flat-square&logo=<name>&logoColor=white` (monochrome `1f2328` keeps it subtle in both light and dark themes).
 - Keep the whole badge row on **one physical line** inside a single `<p align="center">`; splitting one `<img>` per line makes GitHub render one badge per row.
 - Prefer plain Markdown links and lists over HTML tables or emoji decoration. The one exception is the sites table, where a table keeps the index scannable; descriptions in cells are wrapped in `<sub>` so names stay dominant.
+- The sites table is **raw HTML with `width="100%"`** so it spans the same width as the banner (Markdown tables shrink to their content). GitHub keeps the `width` attribute; columns are 站点 / 简介 / 地址, with the URL column right-aligned in `<sub>`.
 - Verify the rendered output with `POST https://api.github.com/markdown` (`{"text": "<README>", "mode": "gfm"}`) when the layout matters — it shows exactly how GitHub will structure the HTML.
 - Every `<img src>` is a third-party service — verify it returns HTTP 200 with an `image/*` content type before pushing.
 - If stat cards are ever added back: the official `github-readme-stats.vercel.app` is frequently paused (HTTP 503 `DEPLOYMENT_PAUSED`); the mirror `github-readme-stats-one.vercel.app` works, while `github-profile-trophy.vercel.app` and `github-readme-activity-graph.vercel.app` return HTTP 402 (payment required).
