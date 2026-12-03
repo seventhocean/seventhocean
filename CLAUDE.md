@@ -12,6 +12,7 @@ The only meaningful file is `README.md`. It is intentionally minimal: a short in
 
 - Keep the minimalist style: no animated banners (`capsule-render`), typing SVGs, stat/trophy cards, or contribution heatmaps. An earlier, much flashier version was deliberately removed.
 - Badge image URLs follow the pattern: `https://img.shields.io/badge/<label>-1f2328?style=flat-square&logo=<name>&logoColor=white` (monochrome `1f2328` keeps it subtle in both light and dark themes).
+- Keep the whole badge row on **one physical line** inside a single `<p align="center">`; splitting one `<img>` per line makes GitHub render one badge per row.
 - Prefer plain Markdown links and lists over HTML tables or emoji decoration.
 - Every `<img src>` is a third-party service — verify it returns HTTP 200 with an `image/*` content type before pushing.
 - If stat cards are ever added back: the official `github-readme-stats.vercel.app` is frequently paused (HTTP 503 `DEPLOYMENT_PAUSED`); the mirror `github-readme-stats-one.vercel.app` works, while `github-profile-trophy.vercel.app` and `github-readme-activity-graph.vercel.app` return HTTP 402 (payment required).
