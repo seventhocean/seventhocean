@@ -8,12 +8,13 @@ This is a **GitHub profile repository** — its only purpose is to host `README.
 
 ## Making Changes
 
-The only meaningful file is `README.md`. It is intentionally minimal: a short intro, a monochrome shields.io badge row for the tech stack, featured projects, sites, and contact links. When editing:
+The only meaningful file is `README.md`. It is intentionally minimal: a centered name + primary links, a monochrome shields.io badge row for the tech stack, a sites table, and a muted contact line. Featured projects and personal taglines were deliberately removed. When editing:
 
 - Keep the minimalist style: no animated banners (`capsule-render`), typing SVGs, stat/trophy cards, or contribution heatmaps. An earlier, much flashier version was deliberately removed.
 - Badge image URLs follow the pattern: `https://img.shields.io/badge/<label>-1f2328?style=flat-square&logo=<name>&logoColor=white` (monochrome `1f2328` keeps it subtle in both light and dark themes).
 - Keep the whole badge row on **one physical line** inside a single `<p align="center">`; splitting one `<img>` per line makes GitHub render one badge per row.
-- Prefer plain Markdown links and lists over HTML tables or emoji decoration.
+- Prefer plain Markdown links and lists over HTML tables or emoji decoration. The one exception is the sites table, where a table keeps the index scannable; descriptions in cells are wrapped in `<sub>` so names stay dominant.
+- Verify the rendered output with `POST https://api.github.com/markdown` (`{"text": "<README>", "mode": "gfm"}`) when the layout matters — it shows exactly how GitHub will structure the HTML.
 - Every `<img src>` is a third-party service — verify it returns HTTP 200 with an `image/*` content type before pushing.
 - If stat cards are ever added back: the official `github-readme-stats.vercel.app` is frequently paused (HTTP 503 `DEPLOYMENT_PAUSED`); the mirror `github-readme-stats-one.vercel.app` works, while `github-profile-trophy.vercel.app` and `github-readme-activity-graph.vercel.app` return HTTP 402 (payment required).
 
