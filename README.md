@@ -1,19 +1,15 @@
-<div align="center">
-
-# Winter
-
-[主页](https://waitwinter.homes) · [博客](https://winterwait.com) · [小店](https://winterai.cc) · [邮箱](mailto:waitwinter0521@163.com)
-
-</div>
-
-## 技术栈
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" />
+    <img src="assets/banner-light.svg" alt="Winter" width="100%" />
+  </picture>
+</p>
 
 <p align="center"><img alt="Linux" src="https://img.shields.io/badge/Linux-1f2328?style=flat-square&logo=linux&logoColor=white" /> <img alt="Docker" src="https://img.shields.io/badge/Docker-1f2328?style=flat-square&logo=docker&logoColor=white" /> <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-1f2328?style=flat-square&logo=kubernetes&logoColor=white" /> <img alt="Nginx" src="https://img.shields.io/badge/Nginx-1f2328?style=flat-square&logo=nginx&logoColor=white" /> <img alt="Python" src="https://img.shields.io/badge/Python-1f2328?style=flat-square&logo=python&logoColor=white" /> <img alt="Go" src="https://img.shields.io/badge/Go-1f2328?style=flat-square&logo=go&logoColor=white" /> <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-1f2328?style=flat-square&logo=typescript&logoColor=white" /> <img alt="Flask" src="https://img.shields.io/badge/Flask-1f2328?style=flat-square&logo=flask&logoColor=white" /> <img alt="Redis" src="https://img.shields.io/badge/Redis-1f2328?style=flat-square&logo=redis&logoColor=white" /> <img alt="MySQL" src="https://img.shields.io/badge/MySQL-1f2328?style=flat-square&logo=mysql&logoColor=white" /></p>
 
-## 站点
-
 | 站点 | 简介 |
 | :--- | :--- |
+| **[主页](https://waitwinter.homes)** | <sub>个人主页，文章与作品入口</sub> |
 | **[冬天 AI 小店](https://winterai.cc)** | <sub>AI 订阅与效率好物</sub> |
 | **[冬天 · Blog](https://winterwait.com)** | <sub>记录生活感悟与知识</sub> |
 | **[Winter · Mail](https://mail.wintermiss.com)** | <sub>个人临时邮箱服务</sub> |
